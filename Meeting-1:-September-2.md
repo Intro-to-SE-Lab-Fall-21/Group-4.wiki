@@ -1,1 +1,0 @@
-Discuss tasks to be completed before end of Sprint 1. Add issues as discussed (readme, user-stories, etc.). Decide on what coding concepts to review/learn before next meeting. Complete SRS. 
