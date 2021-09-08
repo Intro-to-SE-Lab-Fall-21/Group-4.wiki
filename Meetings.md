@@ -1,2 +1,2 @@
-## Meeting 1:
-*Discuss tasks to be completed before end of Sprint 1. Add issues as discussed (readme, user-stories, etc.). Decide on what coding concepts to review/learn *before next meeting. Complete SRS. 
+## Meeting 1 (September 2):
+* Discuss tasks to be completed before end of Sprint 1. Add issues as discussed (readme, user-stories, etc.). Decide on what coding concepts to review/learn * before next meeting. Complete SRS. 
