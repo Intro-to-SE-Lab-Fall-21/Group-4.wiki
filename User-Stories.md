@@ -7,14 +7,17 @@ As a user, if I enter my information incorrectly, I want the system to alert me 
 As a user, I want my email to be secure by only allowing me into my email account if I enter the correct credentials. 
 
 ## **User Story #2: Email Client Home Page**
-### Previewing 
-* As a user, I want access to all of the emails in my inbox after I have logged in, preferably in order of their send date. 
-* As a user, I want to have a "compose" or similar button to take me to a new window where I can write and send emails. 
-* As a user, I want to be able to logout from my email account in order to protect my privacy. 
+### Viewing and Accessing Emails:
+As a user, I want to see all of the emails in my inbox in a list. 
+### Compose Path:
+As a user, I want to have a button clearly labeled "compose" or something similar that takes me to the composition page.
+### Logout Security:
+As a user, I want to be able to logout from my email account in order to protect my privacy. 
 
 ## **User Story #3**
-**Sending Emails**
-* As a user, I want to be able to send emails directly from my client after I write them. 
-* As a user, I want to be able to send different types of attachments with my emails.
+### Sending Emails:
+As a user, I want to be able to send emails directly from my client after I write them. 
+### Attachments:
+As a user, I want to be able to send different types of attachments with my emails.
 
 
