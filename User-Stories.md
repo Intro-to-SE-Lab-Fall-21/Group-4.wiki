@@ -1,5 +1,5 @@
 ## **User Story #1**
-###Logging In
+### Logging In
 Successful Login:
 * As a user, I want to be able to login to my email account with my correct credentials with no system errors.
 * As a user, I want the system to quickly take me to my inbox when I login.
