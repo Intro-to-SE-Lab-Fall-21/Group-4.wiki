@@ -6,8 +6,8 @@ As a user, if I enter my information incorrectly, I want the system to alert me 
 ### Login Security:
 As a user, I want my email to be secure by only allowing me into my email account if I enter the correct credentials. 
 
-## **User Story #2**
-**Email Page**
+## **User Story #2: Email Client Home Page**
+### Previewing 
 * As a user, I want access to all of the emails in my inbox after I have logged in, preferably in order of their send date. 
 * As a user, I want to have a "compose" or similar button to take me to a new window where I can write and send emails. 
 * As a user, I want to be able to logout from my email account in order to protect my privacy. 
