@@ -14,7 +14,7 @@ As a user, I want to have a button clearly labeled "compose" or something simila
 ### Logout Security:
 As a user, I want to be able to logout from my email account in order to protect my privacy. 
 
-## **User Story #3**
+## **User Story #3: Email Sending**
 ### Sending Emails:
 As a user, I want to be able to send emails directly from my client after I write them. 
 ### Attachments:
