@@ -1,19 +1,19 @@
 ## **User Story #1**
 **Logging In**
-* Users should be able to login to their emails
-* If login is successful, user should be allowed access to their emails
-* If login is unsuccessful, email client should prompt user to retype in their information
-* Users' security should be prioritized
-
+* As a user, I want to be able to login to my email account with my correct credentials with no system errors.
+* As a user, I want the system to quickly take me to my inbox when I login.
+* As a user, if I enter my information incorrectly, I want the system to alert me in a meaningful yet unalarming way.
+* As a user, I want my email to be secure by only allowing me into my email account if I enter the correct credentials. 
 
 ## **User Story #2**
 **Email Page**
-* Users should be able to read all their emails on this page
-* Users should be able to access the send emails page from here
-* Users should be able to logout from this page too
+* As a user, I want access to all of the emails in my inbox after I have logged in, preferably in order of their send date. 
+* As a user, I want to have a "compose" or similar button to take me to a new window where I can write and send emails. 
+* As a user, I want to be able to logout from my email account in order to protect my privacy. 
 
 ## **User Story #3**
 **Sending Emails**
-* Users should be able to send emails from here
-* Attachments such as pictures and files should also be able to be sent from here
+* As a user, I want to be able to send emails directly from my client after I write them. 
+* As a user, I want to be able to send different types of attachments with my emails.
+
 
