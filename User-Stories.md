@@ -1,10 +1,10 @@
 ## **User Story #1**
 ### Logging In
-*Successful Login:
+* Successful Login:
 As a user, I want to be able to login to my email account with my correct credentials with no system errors; I also want the system to quickly take me to my inbox when I login.
-*Unsuccessful Login:
+* Unsuccessful Login:
 As a user, if I enter my information incorrectly, I want the system to alert me in a meaningful yet unalarming way.
-*/nLogin Security:
+* /n Login Security:
 As a user, I want my email to be secure by only allowing me into my email account if I enter the correct credentials. 
 
 ## **User Story #2**
