@@ -1,2 +1,6 @@
 ## Meeting 1 (September 2):
-* Discuss tasks to be completed before end of Sprint 1. Add issues as discussed (readme, user-stories, etc.). Decide on what coding concepts to review/learn * before next meeting. Complete SRS. 
+* Conducted on WebEx
+
+* Time Spent in Meeting: 1 Hour 45 Minutes
+
+* Discuss tasks to be completed before end of Sprint 1. Add issues as discussed (readme, user-stories, etc.). Decide on what coding concepts to review/learn before next meeting. Complete the SRS document. Members also discussed how to navigate Github, and use the many features it has.
