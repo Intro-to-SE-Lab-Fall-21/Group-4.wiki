@@ -11,3 +11,10 @@
 * Time Spent in Meeting: 30 minutes
 
 * Reviewed all work done in Sprint 1
+
+## Meeting 3 (September 14):
+* Conducted over FaceTime
+
+* Time Spent in Meeting: 25 minutes
+
+* Reviewed what tools we need to study to build the email client. Decided on what we need to continue learning. 
