@@ -18,3 +18,10 @@
 * Time Spent in Meeting: 25 minutes
 
 * Reviewed what tools we need to study to build the email client. Decided on what we need to continue learning. 
+
+## Meeting 4 (September 22):
+* Conducted at lab
+
+* Time Spent in Meeting: 1 Hour and 40 minutes
+
+* Reviewed what tools we need to study to build the email client. Decided on using an API. Planned on meeting this week to start implementing our program.
