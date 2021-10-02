@@ -36,3 +36,11 @@
 * Time Spent in Meeting: 4 Hour and 30 minutes
 
 * Researched API's more as well as imap and smtp protocols. Firmly decided against using API's and on building our own client with Python libraries Flask and Flask-Mail. Coded a simple basis for sending emails. Planned to continue researching methods for integrating html with the website. 
+
+
+## Meeting 6 (September 30):
+* Conducted on Campus at Swalm
+
+* Time Spent in Meeting: 20 minutes
+
+* Finished up work on diagrams and discussed how to make each email link to its own page. Planned to figure out how to format emails correctly on webpage.
