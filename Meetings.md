@@ -38,9 +38,51 @@
 * Researched API's more as well as imap and smtp protocols. Firmly decided against using API's and on building our own client with Python libraries Flask and Flask-Mail. Coded a simple basis for sending emails. Planned to continue researching methods for integrating html with the website. 
 
 
-## Meeting 6 (September 30):
+## Meeting 6 (September 29):
+* Conducted in Lab
+
+* Time Spent in Meeting: 1 Hour 40 minutes
+
+* Worked on reading and writing emails. Planned together future development and worked to produce the diagrams (nearly complete).
+
+
+## Meeting 7 (September 30):
 * Conducted on Campus at Swalm
 
 * Time Spent in Meeting: 20 minutes
 
 * Finished up work on diagrams and discussed how to make each email link to its own page. Planned to figure out how to format emails correctly on webpage.
+
+
+## Meeting 8 (October 6):
+* Conducted in Lab
+
+* Time Spent in Meeting: 1 Hour 40 minutes
+
+* Further planned the development of reading emails and writing emails (Most work is being done at home now). 
+
+
+## Meeting 9 (October 8):
+* Conducted on Campus
+
+* Time Spent in Meeting: 15 minutes
+
+* Mainly check in to see that everyone is on the same page working on the email client. Planned to continue working on our various tasks (Connor: Reading Emails, Tanner: Composing/Researching PyTest, Clarence: N/A)
+
+
+## Meeting 10 (October 13):
+* Conducted in Lab
+
+* Time Spent in Meeting: 1 Hour 40 Minutes
+
+* Continued to work on the functionality of the email client, (working on individual projects). Also planned the implementation of email parsing, forwarding, and the search bar. 
+
+
+## Meeting 11 (October 19):
+* Conducted on Campus at Swalm
+
+* Time Spent in Meeting: <To Be Added>
+
+* <To Be Added>
+
+
