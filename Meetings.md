@@ -78,11 +78,19 @@
 * Continued to work on the functionality of the email client, (working on individual projects). Also planned the implementation of email parsing, forwarding, and the search bar. 
 
 
-## Meeting 11 (October 19):
-* Conducted on Campus at Swalm
+## Meeting 11 (October 20):
+* Conducted on Campus at the Library
 
-* Time Spent in Meeting: <To Be Added>
+* Time Spent in Meeting: 2 Hours
 
-* <To Be Added>
+* Worked on reply, forward, search bar, and attachments. Planned future development of these features as well as testing. 
+
+
+## Meeting 12 (October 20):
+* Conducted in Lab
+
+* Time Spent in Meeting: 1 Hour 40 Minutes
+
+* Worked on tests, documentation, and planning. Also presented email client in current state. 
 
 
