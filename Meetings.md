@@ -94,3 +94,10 @@
 * Worked on tests, documentation, and planning. Also presented email client in current state. 
 
 
+## Meeting 13 (October 21):
+* Conducted on campus at Swalm
+
+* Time Spent in Meeting: 20 minutes
+
+* Worked on finishing documentation for sprint 3. Planned future development in testing and Sprint 4 features.
+
