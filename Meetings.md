@@ -101,3 +101,11 @@
 
 * Worked on finishing documentation for sprint 3. Planned future development in testing and Sprint 4 features.
 
+
+## Meeting 14 (October 26):
+* Conducted on campus at Swalm
+
+* Time Spent in Meeting: 15 minutes
+
+* Worked on last problems with the attachments functionality. Between the different approaches attempted, a combination was created that solved the issue
+
