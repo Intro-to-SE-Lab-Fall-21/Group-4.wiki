@@ -109,3 +109,10 @@
 
 * Worked on last problems with the attachments functionality. Between the different approaches attempted, a combination was created that solved the issue
 
+
+## Meeting 15 (October 27):
+* Conducted at lab
+
+* Time Spent in Meeting: 1 hour and 15 minutes
+
+* Fixed attachments for windows machines. Planned for sprint 4; decided on creating a notes functionality, and a trash-to-delete functionality.
