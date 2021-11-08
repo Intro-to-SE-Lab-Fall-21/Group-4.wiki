@@ -116,3 +116,27 @@
 * Time Spent in Meeting: 1 hour and 15 minutes
 
 * Fixed attachments for windows machines. Planned for sprint 4; decided on creating a notes functionality, and a trash-to-delete functionality.
+
+
+## Meeting 16 (October 28):
+* Conducted on campus at Swalm
+
+* Time Spent in Meeting: 20 minutes
+
+* planned development of delete email function as well as notes function. 
+
+
+## Meeting 17 (November 2):
+* Conducted on campus at Swalm
+
+* Time Spent in Meeting: 15 minutes
+
+* Touched base on new requirements development. Began planning on testing.
+
+
+## Meeting 18 (November 4):
+* Conducted on campus at Swalm
+
+* Time Spent in Meeting: 20 minutes
+
+* Same topics as previous meeting. Touched base on delete email function and notes function development. Also talked briefly about testing.
