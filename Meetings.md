@@ -134,7 +134,15 @@
 * Touched base on new requirements development. Began planning on testing.
 
 
-## Meeting 18 (November 4):
+## Meeting 18 (November 3):
+* Conducted at lab
+
+* Time Spent in Meeting: 1 hour and 15 minutes
+
+* Tanner stayed at home due to sickness and worked on notes function development. Connor and Clarence were at lab planning and further developing deleting email functionality.
+
+
+## Meeting 19 (November 4):
 * Conducted on campus at Swalm
 
 * Time Spent in Meeting: 20 minutes
